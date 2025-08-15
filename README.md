@@ -200,6 +200,6 @@ A categorized list of the most widely used npm packages, with explanations on wh
 
 ---
 
-**Author:** _Your Name_  
+**Author:** Shahana Parveen  
 **Repository:** `npm-packages`
 

@@ -105,7 +105,7 @@ A complete reference of commonly used npm commands for installing packages, orga
 
 ---
 
-**Author:** _Your Name_  
+**Author:** Shahana Parveen  
 **Repository:** `npm-packages`
 # 📚 Popular NPM Packages & Their Uses
 
